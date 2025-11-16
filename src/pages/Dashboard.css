@@ -1,0 +1,89 @@
+ /* Full dashboard layout */
+.dashboard-wrapper {
+  display: flex;
+  height: 100vh;             /* full screen height */
+  overflow: hidden;          /* disable page scroll */
+  padding: 0;
+  margin: 0;
+}
+
+/* Left column */
+.task-list-section {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border-right: 1px solid #e5e5e5;
+}
+
+/* Task form stays fixed at the top */
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.task-form input,
+.task-form button {
+  padding: 10px;
+  font-size: 14px;
+}
+
+/* Task list scrolls inside */
+.task-list {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+/* Individual task items */
+.task-item {
+  padding: 12px;
+  background: #f7f7f7;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Right column (AI Panel) */
+.ai-guide-section {
+  width: 50%;
+  height: 80%;
+  padding: 20px;
+  box-sizing: border-box;
+  background: #f9fafc;
+ 
+}
+
+/* AI Guide box */
+.ai-guide-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.08);
+  min-height: 100%;
+  box-sizing: border-box;
+   
+}
+
+/* AI Output */
+.ai-output {
+  white-space: pre-wrap;
+  height: 600px;
+  margin-top: 12px;
+  line-height: 1.6;
+  font-size: 14px;
+  padding: 15px;
+  background: #f5f7fa;
+  border-radius: 10px;
+  overflow-y: scroll;
+}
+
+/* Disable page scroll entirely */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}

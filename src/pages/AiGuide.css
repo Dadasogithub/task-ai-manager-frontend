@@ -1,0 +1,23 @@
+.ai-output {
+  background: #f9f9f9;
+  padding: 16px;
+  border-radius: 8px;
+  line-height: 1.6;
+  font-size: 15px;
+  white-space: pre-wrap;
+  overflow-y: scroll;
+  height: 80%;
+}
+
+.ai-output h2, .ai-output h3 {
+  margin-top: 12px;
+  color: #333;
+}
+
+.ai-output ul {
+  margin-left: 20px;
+}
+
+.ai-output strong, .ai-output b {
+  color: #222;
+}
